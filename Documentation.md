@@ -1,8 +1,15 @@
 ## Project Description
-ReonixeDungeons is a short, 2D-platformer Metroidvania type game inspired from Hollow Knight and Pixel Dungeon. It is developed using the Godot Game Engine. 
+ReonixeDungeons is a short, 2D-platformer Metroidvania type game inspired from Hollow Knight and Pixel Dungeon. It is developed using the Godot Game Engine. This project is licensed under the permissive [MIT License](https://mit-license.org/). Note that this license is subject to change.
 
-## Project Features
-
+## Project Features (Incomplete)
+- Player movement and controls
+- Health and Mana/energy system and various abilities
+- Consumables and Inventory system
+- A roster of enemies
+- Levels, obstacles and interactable objects
+- Save/Load and pause system
+- In-game debugging console and FPS counter
+- Bosses 
 
 ## General Architecture
 The project is divided into several distinct folders, each with its own distinct purpose. It is designed to be modular, flexible, and easy to observe, modify and scale them.
