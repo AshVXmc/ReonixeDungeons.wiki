@@ -1,6 +1,26 @@
 ## Project Description
 ReonixeDungeons is a short, 2D-platformer Metroidvania type game inspired from Hollow Knight and Pixel Dungeon. It is developed using the Godot Game Engine. This project is licensed under the permissive [MIT License](https://mit-license.org/). Note that this license is subject to change.
 
+## License and Extras
+License for this game and repository can be viewed [here](https://github.com/AshVXmc/ReonixeDungeons/blob/main/LICENSE). The license is subject to change.
+I'm working on this project for fun, so the update schedule won't always be consistent.
+
+For bugs and issues check out [this repository page](https://gitlab.com/AshVXmc/reonixedungeons/-/issues) and my WIP [itch.io profile page](https://ashvxmc.itch.io/).
+
+## Tools I use
+- [Godot game engine](https://godotengine.org/)
+- [BFXR](https://www.bfxr.net/) for Audio
+- [Adobe photoshop](https://www.photoshop.com/en) for art
+- [A pixel art scaler tool](https://lospec.com/pixel-art-scaler/) on the web
+
+## Building and running from source
+1. Install the [latest version of Godot](https://godotengine.org/download)
+2. Download the project from this repository
+3. Import the project into the engine
+4. Build and run the game
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 ## Project Features (Incomplete)
 - Player movement and controls
 - Health and Mana/energy system and various abilities
@@ -24,8 +44,5 @@ The Player node and script is generally the most essential piece in any level sc
 ### UI layers
 UI layers are separated thoroughly (although some may argue its split into too many different chunks that it makes it harder to track) for each component. For example, the Heart and Mana UI layer are separate (legacy code, was made a long time ago and too lazy to refactor), But as long as its bundled together, everything should be working.
 
-
-## Debugging tools
-I provided a few in-game tools to aid debugging outside the game engine editor:
 
 ### Debug console
